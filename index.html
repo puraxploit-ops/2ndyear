@@ -1,0 +1,1245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 2nd Anniversary Kannamma!</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        :root {
+            --primary: #ff3e6c;
+            --secondary: #ff9a9e;
+            --accent: #ffd166;
+            --light: #fad0c4;
+            --dark: #5a2a2a;
+            --text: #333;
+        }
+
+        body {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            min-height: 100vh;
+            color: white;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+
+        /* 3D Love Portal */
+        .love-portal {
+            position: fixed;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 300px;
+            height: 300px;
+            border-radius: 50%;
+            background: radial-gradient(circle, var(--primary) 0%, transparent 70%);
+            animation: portalPulse 4s infinite;
+            z-index: -2;
+            filter: blur(40px);
+            opacity: 0.3;
+        }
+
+        @keyframes portalPulse {
+            0%, 100% { transform: translate(-50%, -50%) scale(1); opacity: 0.3; }
+            50% { transform: translate(-50%, -50%) scale(1.2); opacity: 0.5; }
+        }
+
+        /* Floating Elements */
+        .floating-element {
+            position: absolute;
+            animation: float 6s ease-in-out infinite;
+        }
+
+        .floating-heart {
+            color: var(--primary);
+            font-size: 24px;
+        }
+
+        .floating-nickname {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 14px;
+            backdrop-filter: blur(10px);
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(5deg); }
+        }
+
+        /* Main Content - EMPHASIZING 2ND ANNIVERSARY */
+        .main-content {
+            text-align: center;
+            padding: 60px 20px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .anniversary-title {
+            font-size: 5rem;
+            background: linear-gradient(45deg, var(--primary), var(--accent));
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 20px;
+            animation: titleGlow 3s ease-in-out infinite alternate;
+            text-shadow: 0 0 30px rgba(255, 62, 108, 0.5);
+        }
+
+        @keyframes titleGlow {
+            from { text-shadow: 0 0 30px var(--primary); }
+            to { text-shadow: 0 0 50px var(--accent); }
+        }
+
+        .anniversary-badge {
+            background: linear-gradient(45deg, var(--primary), var(--accent));
+            color: white;
+            padding: 20px 40px;
+            border-radius: 50px;
+            font-size: 2rem;
+            font-weight: bold;
+            display: inline-block;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 30px rgba(255, 62, 108, 0.4);
+            animation: badgePulse 2s ease-in-out infinite;
+            border: 3px solid rgba(255, 255, 255, 0.3);
+        }
+
+        @keyframes badgePulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .anniversary-subtitle {
+            font-size: 1.5rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* Distance Counter - Made Secondary */
+        .distance-counter {
+            background: rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 25px;
+            margin: 30px auto;
+            max-width: 500px;
+            border: 1px solid rgba(255, 255, 255, 0.15);
+            opacity: 0.8;
+        }
+
+        .counter-number {
+            font-size: 2rem;
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        /* Story Sections */
+        .story-section {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 40px;
+            margin: 40px 0;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            transition: all 0.3s ease;
+        }
+
+        .story-section:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 30px rgba(255, 62, 108, 0.2);
+        }
+
+        .story-title {
+            color: var(--accent);
+            font-size: 2rem;
+            margin-bottom: 20px;
+            text-align: center;
+        }
+
+        .story-content {
+            line-height: 1.8;
+            font-size: 1.1rem;
+            text-align: justify;
+        }
+
+        .highlight {
+            color: var(--accent);
+            font-weight: bold;
+        }
+
+        /* FIXED TIMELINE STYLES */
+        .timeline-container {
+            position: relative;
+            max-width: 900px;
+            margin: 60px auto;
+            padding: 60px 20px;
+        }
+
+        .timeline {
+            position: relative;
+            height: 8px;
+            background: linear-gradient(90deg, var(--primary), var(--accent));
+            border-radius: 4px;
+            margin: 0 50px;
+        }
+
+        .timeline-milestone {
+            position: absolute;
+            top: 50%;
+            transform: translate(-50%, -50%);
+            width: 80px;
+            height: 80px;
+            background: var(--primary);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            border: 4px solid white;
+            box-shadow: 0 0 0 6px rgba(255, 255, 255, 0.2);
+            z-index: 10;
+        }
+
+        .timeline-milestone:hover {
+            transform: translate(-50%, -50%) scale(1.2);
+            box-shadow: 0 0 25px var(--primary), 0 0 0 6px rgba(255, 255, 255, 0.3);
+        }
+
+        .timeline-milestone i {
+            font-size: 1.8rem;
+            color: white;
+        }
+
+        .milestone-content {
+            position: absolute;
+            top: 100px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: rgba(255, 255, 255, 0.95);
+            color: var(--dark);
+            padding: 25px;
+            border-radius: 15px;
+            width: 300px;
+            display: none;
+            border: 2px solid var(--primary);
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+            z-index: 20;
+            text-align: center;
+        }
+
+        .milestone-content h4 {
+            color: var(--primary);
+            margin-bottom: 12px;
+            font-size: 1.4rem;
+        }
+
+        .milestone-content p {
+            line-height: 1.6;
+            color: #555;
+            font-size: 1rem;
+        }
+
+        .milestone-content::after {
+            content: '';
+            position: absolute;
+            top: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 0;
+            border-left: 12px solid transparent;
+            border-right: 12px solid transparent;
+            border-bottom: 12px solid var(--primary);
+        }
+
+        /* Enhanced Future Section */
+        .future-vision {
+            background: linear-gradient(135deg, rgba(255, 214, 102, 0.1), rgba(255, 62, 108, 0.1));
+            border-radius: 20px;
+            padding: 50px;
+            margin: 60px 0;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .future-vision::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent), var(--primary));
+        }
+
+        .future-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .future-card {
+            background: rgba(255, 255, 255, 0.08);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .future-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.1), transparent);
+            transition: all 0.6s ease;
+        }
+
+        .future-card:hover::before {
+            left: 100%;
+        }
+
+        .future-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 30px rgba(255, 62, 108, 0.3);
+            background: rgba(255, 255, 255, 0.12);
+        }
+
+        .future-icon {
+            font-size: 3rem;
+            color: var(--accent);
+            margin-bottom: 20px;
+        }
+
+        .future-title {
+            color: var(--accent);
+            font-size: 1.5rem;
+            margin-bottom: 15px;
+        }
+
+        /* Photo Gallery */
+        .photo-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin: 40px 0;
+        }
+
+        .photo-item {
+            height: 250px;
+            border-radius: 15px;
+            overflow: hidden;
+            position: relative;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            background: linear-gradient(45deg, var(--primary), var(--secondary));
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            color: white;
+            font-size: 3rem;
+        }
+
+        .photo-item:hover {
+            transform: translateY(-10px) scale(1.05);
+            box-shadow: 0 15px 30px rgba(255, 62, 108, 0.4);
+        }
+
+        /* Memory Wall */
+        .memory-wall {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 25px;
+            margin: 50px 0;
+        }
+
+        .memory-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            padding: 25px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+        }
+
+        .memory-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(255, 62, 108, 0.3);
+        }
+
+        .memory-icon {
+            font-size: 2.5rem;
+            color: var(--accent);
+            margin-bottom: 15px;
+            text-align: center;
+        }
+
+        /* 4-YEAR COUNTDOWN TIMER */
+        .countdown-timer {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            border-radius: 20px;
+            padding: 50px;
+            margin: 60px auto;
+            max-width: 800px;
+            text-align: center;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .countdown-timer::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, var(--accent), var(--primary));
+        }
+
+        .timer-title {
+            font-size: 2.2rem;
+            margin-bottom: 10px;
+            color: var(--accent);
+        }
+
+        .timer-subtitle {
+            font-size: 1.1rem;
+            margin-bottom: 40px;
+            opacity: 0.9;
+        }
+
+        .timer-display {
+            display: flex;
+            justify-content: center;
+            gap: 25px;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+
+        .timer-unit {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 25px 20px;
+            border-radius: 15px;
+            min-width: 120px;
+            transition: all 0.3s ease;
+        }
+
+        .timer-unit:hover {
+            transform: translateY(-5px);
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .timer-number {
+            font-size: 3rem;
+            color: var(--accent);
+            font-weight: bold;
+            margin-bottom: 8px;
+        }
+
+        .timer-label {
+            font-size: 1rem;
+            opacity: 0.9;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+
+        /* Secret Messages */
+        .secret-message {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: var(--primary);
+            color: white;
+            padding: 15px 25px;
+            border-radius: 50px;
+            cursor: pointer;
+            box-shadow: 0 5px 15px rgba(255, 62, 108, 0.4);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .secret-message:hover {
+            transform: scale(1.1);
+        }
+
+        .message-popup {
+            position: fixed;
+            bottom: 80px;
+            right: 20px;
+            background: rgba(255, 255, 255, 0.95);
+            color: var(--dark);
+            padding: 20px;
+            border-radius: 15px;
+            max-width: 300px;
+            display: none;
+            z-index: 1000;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            .anniversary-title {
+                font-size: 3rem;
+            }
+            
+            .anniversary-badge {
+                font-size: 1.5rem;
+                padding: 15px 30px;
+            }
+            
+            .anniversary-subtitle {
+                font-size: 1.2rem;
+            }
+            
+            .counter-number {
+                font-size: 1.8rem;
+            }
+            
+            .timeline {
+                margin: 0 30px;
+            }
+            
+            .timeline-milestone {
+                width: 60px;
+                height: 60px;
+            }
+            
+            .timeline-milestone i {
+                font-size: 1.4rem;
+            }
+            
+            .milestone-content {
+                width: 250px;
+                top: 80px;
+            }
+            
+            .story-content {
+                font-size: 1rem;
+            }
+            
+            .timer-display {
+                gap: 15px;
+            }
+            
+            .timer-unit {
+                min-width: 90px;
+                padding: 20px 15px;
+            }
+            
+            .timer-number {
+                font-size: 2.2rem;
+            }
+            
+            .future-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .future-vision {
+                padding: 30px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="love-portal"></div>
+    
+    <!-- Floating Elements -->
+    <div class="floating-element" style="top: 20%; left: 10%; animation-delay: 0s;">
+        <div class="floating-heart">❤️</div>
+    </div>
+    <div class="floating-element" style="top: 80%; left: 15%; animation-delay: 1s;">
+        <div class="floating-nickname">Mad Fellow</div>
+    </div>
+    <div class="floating-element" style="top: 30%; right: 10%; animation-delay: 2s;">
+        <div class="floating-heart">💖</div>
+    </div>
+    <div class="floating-element" style="top: 70%; right: 15%; animation-delay: 3s;">
+        <div class="floating-nickname">Potato Chips</div>
+    </div>
+
+    <div class="container">
+        <!-- Main Header - EMPHASIZING 2ND ANNIVERSARY -->
+        <div class="main-content">
+            <h1 class="anniversary-title">Happy 2nd Anniversary Kannamma!</h1>
+            
+            <div class="anniversary-badge">
+                🎉 2 Years of Love 🎉
+            </div>
+            
+            <p class="anniversary-subtitle">
+                730 days of beautiful memories, endless laughter, and a love that grows stronger every moment
+            </p>
+            
+            <!-- Distance Counter - Made Secondary -->
+            <div class="distance-counter">
+                <h3 style="margin-bottom: 15px; font-size: 1.1rem;">Days Since I Last Held You</h3>
+                <div class="counter-number">120</div>
+                <p style="margin-top: 15px; opacity: 0.8; font-size: 0.9rem;">
+                    Every day brings us closer to forever together 💫
+                </p>
+            </div>
+        </div>
+
+
+        <!-- Our Story Begins -->
+        <div class="story-section">
+            <h2 class="story-title">How It All Began</h2>
+            <div class="story-content">
+                <p>It all started in that seminar hall where UPSC classes were held. I wasn't even supposed to be there that day, but something led me to that seat. That's when I saw you for the first time.</p>
+                
+                <p>There was something magnetic about your presence. You weren't loud or flashy, just... different. <span class="highlight">Precious</span>. That's the word my heart chose.</p>
+                
+                <p>You were sitting just a few rows away, wearing a white top, talking softly to your friend. Even in that crowd, I could sense the calm energy you carried. Your eyes, your voice, the way you smiled—it wasn't just charm, it was something deeper.</p>
+                
+                <p>For the next ten days, I kept noticing you. Observing you in corridors, seminar halls, canteen corners—anywhere you walked, my eyes searched for you. I didn't even know your name, but I was dreaming about you.</p>
+            </div>
+        </div>
+
+        <!-- FIXED Interactive Timeline -->
+        <div class="timeline-container">
+            <h2 style="text-align: center; margin-bottom: 40px; color: var(--accent);">Our 2-Year Journey</h2>
+            <div class="timeline">
+                <div class="timeline-milestone" style="left: 0%;" onclick="showMilestone(1)">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <div class="timeline-milestone" style="left: 25%;" onclick="showMilestone(2)">
+                    <i class="fas fa-kiss-wink-heart"></i>
+                </div>
+                <div class="timeline-milestone" style="left: 50%;" onclick="showMilestone(3)">
+                    <i class="fas fa-ring"></i>
+                </div>
+                <div class="timeline-milestone" style="left: 75%;" onclick="showMilestone(4)">
+                    <i class="fas fa-home"></i>
+                </div>
+                <div class="timeline-milestone" style="left: 100%;" onclick="showMilestone(5)">
+                    <i class="fas fa-infinity"></i>
+                </div>
+            </div>
+            
+            <!-- Milestone Contents -->
+            <div class="milestone-content" id="milestone1">
+                <h4>First Meeting</h4>
+                <p>That magical day in the seminar hall when our eyes met for the first time and my world changed forever</p>
+            </div>
+            <div class="milestone-content" id="milestone2">
+                <h4>First Kiss</h4>
+                <p>In the theatre, our lips met and I knew you were the one I wanted to spend my life with</p>
+            </div>
+            <div class="milestone-content" id="milestone3">
+                <h4>Our Promise</h4>
+                <p>The day we promised to wait for each other no matter the distance or time apart</p>
+            </div>
+            <div class="milestone-content" id="milestone4">
+                <h4>Future Home</h4>
+                <p>Our dream home where we'll build our life together and create endless memories</p>
+            </div>
+            <div class="milestone-content" id="milestone5">
+                <h4>Forever Together</h4>
+                <p>The day we'll finally be together forever, never to be separated again</p>
+            </div>
+        </div>
+
+        <!-- Enhanced Future Vision Section -->
+        <div class="future-vision">
+            <h2 class="story-title">Our Beautiful Future Awaits</h2>
+            <div class="story-content" style="text-align: center; margin-bottom: 30px;">
+                <p>This is just the beginning of our forever. While we wait through these 4 years apart, let's dream about all the beautiful moments still to come...</p>
+            </div>
+            
+            <div class="future-grid">
+                <div class="future-card">
+                    <div class="future-icon">🏡</div>
+                    <h3 class="future-title">Our First Home</h3>
+                    <p>A cozy nest filled with love, laughter, and the smell of your cooking. Every corner will tell our story.</p>
+                </div>
+                
+                <div class="future-card">
+                    <div class="future-icon">🌍</div>
+                    <h3 class="future-title">World Explorers</h3>
+                    <p>From Paris to Bali, we'll collect stamps in our passport and memories in our hearts together.</p>
+                </div>
+                
+                <div class="future-card">
+                    <div class="future-icon">👨‍👩‍👧‍👦</div>
+                    <h3 class="future-title">Growing Family</h3>
+                    <p>Little footsteps echoing through our home, tiny hands holding ours, creating our own little world.</p>
+                </div>
+                
+                <div class="future-card">
+                    <div class="future-icon">🎉</div>
+                    <h3 class="future-title">Celebrations Galore</h3>
+                    <p>Birthdays, anniversaries, promotions - every milestone celebrated with double the joy because we're together.</p>
+                </div>
+                
+                <div class="future-card">
+                    <div class="future-icon">🌅</div>
+                    <h3 class="future-title">Golden Years</h3>
+                    <p>Growing old together, sitting on our porch swing, reminiscing about this very moment when we waited for each other.</p>
+                </div>
+                
+                <div class="future-card">
+                    <div class="future-icon">💼</div>
+                    <h3 class="future-title">Dreams Fulfilled</h3>
+                    <p>You in your IPS uniform, me as a successful Business Man - both achieving our dreams, together stronger than ever.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- The First Meet Story -->
+        <div class="story-section">
+            <h2 class="story-title">Our First Meet - October 27th</h2>
+            <div class="story-content">
+                <p>October 27th - a date tattooed on my memory forever. The day I met you. The day my world went from grayscale to full color.</p>
+                
+                <p>I couldn't sleep the night before. My mind was running wild—what would I say? Would I look nervous? Would you like how I looked?</p>
+                
+                <p>We had agreed to meet at Kengeri Metro Station. But of course, there had to be a twist. There are two Kengeri stations. You went to one, I went to the other. I called you. No answer. Panic.</p>
+                
+                <p>Then my phone rang. Your voice—"I'm at Kengeri. I'll reach your side in 5 minutes." I finally breathed.</p>
+                
+                <p>You came out of the metro, smiling. My heart skipped three beats. We both got into the metro again. You sat beside me, and I froze. I couldn't talk. I didn't want to ruin the moment with shaky words.</p>
+            </div>
+        </div>
+
+        <!-- Photo Gallery -->
+        <!-- Photo Gallery Section -->
+<div class="photo-gallery-section">
+    <h2 class="section-title">Our Precious Memories</h2>
+    <p class="section-subtitle">Every moment with you is a treasure I'll cherish forever</p>
+    
+    <div class="photo-gallery">
+        <div class="photo-item" onclick="openPhotoViewer(1)">
+            <img src="baby1.jpg" alt="Our beautiful memory 1" onerror="this.style.display='none'">
+            <div class="photo-placeholder">📸 Baby 1</div>
+        </div>
+        <div class="photo-item" onclick="openPhotoViewer(2)">
+            <img src="baby2.jpg" alt="Our beautiful memory 2" onerror="this.style.display='none'">
+            <div class="photo-placeholder">📸 Baby 2</div>
+        </div>
+        <div class="photo-item" onclick="openPhotoViewer(3)">
+            <img src="baby3.jpg" alt="Our beautiful memory 3" onerror="this.style.display='none'">
+            <div class="photo-placeholder">📸 Baby 3</div>
+        </div>
+        <div class="photo-item" onclick="openPhotoViewer(4)">
+            <img src="baby4.jpg" alt="Our beautiful memory 4" onerror="this.style.display='none'">
+            <div class="photo-placeholder">📸 Baby 4</div>
+        </div>
+        <div class="photo-item" onclick="openPhotoViewer(5)">
+            <img src="baby5.jpg" alt="Our beautiful memory 5" onerror="this.style.display='none'">
+            <div class="photo-placeholder">📸 Baby 5</div>
+        </div>
+    </div>
+</div>
+
+<!-- Photo Viewer Modal -->
+<div class="photo-viewer" id="photoViewer">
+    <div class="viewer-content">
+        <span class="close-btn" onclick="closePhotoViewer()">&times;</span>
+        <div class="photo-container">
+            <img id="viewerImage" src="" alt="">
+        </div>
+        <div class="photo-nav">
+            <button class="nav-btn" onclick="prevPhoto()">❮ Previous</button>
+            <span id="photoCounter">1 / 5</span>
+            <button class="nav-btn" onclick="nextPhoto()">Next ❯</button>
+        </div>
+    </div>
+</div>
+
+<style>
+    /* Photo Gallery Section */
+    .photo-gallery-section {
+        padding: 60px 20px;
+        text-align: center;
+    }
+
+    .section-title {
+        font-size: 2.5rem;
+        color: var(--accent);
+        margin-bottom: 15px;
+        text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    }
+
+    .section-subtitle {
+        font-size: 1.2rem;
+        opacity: 0.9;
+        margin-bottom: 40px;
+        max-width: 600px;
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .photo-gallery {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+        gap: 25px;
+        margin: 40px auto;
+        max-width: 1400px;
+    }
+
+    .photo-item {
+        position: relative;
+        height: 300px;
+        border-radius: 20px;
+        overflow: hidden;
+        cursor: pointer;
+        transition: all 0.4s ease;
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+        border: 2px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .photo-item:hover {
+        transform: translateY(-12px) scale(1.03);
+        box-shadow: 0 20px 40px rgba(255, 62, 108, 0.3),
+                   0 0 30px rgba(255, 209, 102, 0.2);
+        border: 2px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .photo-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transition: all 0.4s ease;
+    }
+
+    .photo-item:hover img {
+        transform: scale(1.1);
+    }
+
+    .photo-placeholder {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, var(--primary), var(--secondary));
+        color: white;
+        font-size: 1.5rem;
+        font-weight: 600;
+        transition: all 0.3s ease;
+    }
+
+    .photo-item img[src] + .photo-placeholder {
+        display: none;
+    }
+
+    .photo-item:hover .photo-placeholder {
+        background: linear-gradient(135deg, var(--secondary), var(--primary));
+    }
+
+    /* Photo Viewer Modal */
+    .photo-viewer {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.9);
+        z-index: 10000;
+        backdrop-filter: blur(10px);
+    }
+
+    .viewer-content {
+        position: relative;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        max-width: 90%;
+        max-height: 90%;
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 20px;
+        padding: 20px;
+        border: 1px solid rgba(255, 255, 255, 0.2);
+        backdrop-filter: blur(20px);
+    }
+
+    .close-btn {
+        position: absolute;
+        top: 15px;
+        right: 20px;
+        font-size: 2.5rem;
+        color: white;
+        cursor: pointer;
+        z-index: 10001;
+        transition: all 0.3s ease;
+    }
+
+    .close-btn:hover {
+        color: var(--accent);
+        transform: scale(1.2);
+    }
+
+    .photo-container {
+        max-width: 100%;
+        max-height: 70vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+
+    .photo-container img {
+        max-width: 100%;
+        max-height: 70vh;
+        border-radius: 15px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    }
+
+    .photo-nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 20px;
+        padding: 0 20px;
+    }
+
+    .nav-btn {
+        background: rgba(255, 255, 255, 0.2);
+        color: white;
+        border: none;
+        padding: 12px 20px;
+        border-radius: 25px;
+        cursor: pointer;
+        transition: all 0.3s ease;
+        backdrop-filter: blur(10px);
+        border: 1px solid rgba(255, 255, 255, 0.3);
+    }
+
+    .nav-btn:hover {
+        background: var(--primary);
+        transform: translateY(-2px);
+        box-shadow: 0 5px 15px rgba(255, 62, 108, 0.4);
+    }
+
+    #photoCounter {
+        color: white;
+        font-size: 1.1rem;
+        font-weight: 600;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+        .photo-gallery {
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+        
+        .photo-item {
+            height: 250px;
+        }
+        
+        .section-title {
+            font-size: 2rem;
+        }
+        
+        .viewer-content {
+            max-width: 95%;
+            padding: 15px;
+        }
+        
+        .photo-nav {
+            flex-direction: column;
+            gap: 15px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .photo-gallery {
+            grid-template-columns: 1fr;
+        }
+        
+        .photo-item {
+            height: 280px;
+        }
+    }
+</style>
+
+<script>
+    let currentPhotoIndex = 1;
+    const totalPhotos = 5;
+
+    function openPhotoViewer(photoNumber) {
+        currentPhotoIndex = photoNumber;
+        const viewer = document.getElementById('photoViewer');
+        const viewerImage = document.getElementById('viewerImage');
+        const photoCounter = document.getElementById('photoCounter');
+        
+        // Try to load the actual image
+        viewerImage.src = `baby${photoNumber}.jpg`;
+        photoCounter.textContent = `${photoNumber} / ${totalPhotos}`;
+        viewer.style.display = 'block';
+        
+        // Prevent body scroll when viewer is open
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closePhotoViewer() {
+        const viewer = document.getElementById('photoViewer');
+        viewer.style.display = 'none';
+        document.body.style.overflow = 'auto';
+    }
+
+    function nextPhoto() {
+        currentPhotoIndex = currentPhotoIndex >= totalPhotos ? 1 : currentPhotoIndex + 1;
+        openPhotoViewer(currentPhotoIndex);
+    }
+
+    function prevPhoto() {
+        currentPhotoIndex = currentPhotoIndex <= 1 ? totalPhotos : currentPhotoIndex - 1;
+        openPhotoViewer(currentPhotoIndex);
+    }
+
+    // Close viewer when clicking outside the image
+    document.getElementById('photoViewer').addEventListener('click', function(e) {
+        if (e.target === this) {
+            closePhotoViewer();
+        }
+    });
+
+    // Keyboard navigation
+    document.addEventListener('keydown', function(e) {
+        const viewer = document.getElementById('photoViewer');
+        if (viewer.style.display === 'block') {
+            if (e.key === 'Escape') closePhotoViewer();
+            if (e.key === 'ArrowRight') nextPhoto();
+            if (e.key === 'ArrowLeft') prevPhoto();
+        }
+    });
+
+    // Preload images for better user experience
+    function preloadImages() {
+        for (let i = 1; i <= totalPhotos; i++) {
+            const img = new Image();
+            img.src = `baby${i}.jpg`;
+        }
+    }
+
+    // Initialize preloading when page loads
+    document.addEventListener('DOMContentLoaded', preloadImages);
+</script>
+
+        <!-- The Proposal Story -->
+        <div class="story-section">
+            <h2 class="story-title">The Scary House Proposal</h2>
+            <div class="story-content">
+                <p>Mantri Mall had seen thousands of love stories, but none like ours. After that magical hand-holding moment, we both were smiling non-stop.</p>
+                
+                <p>I saw it - the Scary House. I thought, "This is it." The perfect place to say what's burning inside me.</p>
+                
+                <p>You looked at the scary house and said, "No no no, I won't go in there." I smiled, "Just trust me." You hesitated but came with me.</p>
+                
+                <p>We walked in. Your hand gripped my arm tight. Every corner, every shadow, every fake ghost made you scream and hide your face in my chest.</p>
+                
+                <p>We reached the darkest corner. No one around. Just me, you, silence... and my heart pounding louder than ever before.</p>
+                
+                <p>I turned to you. My voice shaking. My chest burning. And I whispered those three words for the first time: <span class="highlight">"I love you."</span></p>
+                
+                <p>You paused. One second. Two seconds. It felt like an hour. Then, in that dim-lit, echoing silence... you whispered back: <span class="highlight">"I love you."</span></p>
+            </div>
+        </div>
+
+        <!-- Memory Wall -->
+        <div class="memory-wall">
+            <div class="memory-card">
+                <div class="memory-icon">💘</div>
+                <h4>First Text</h4>
+                <p>"Hi. You are the new student, right?" - The message that started it all</p>
+            </div>
+            <div class="memory-card">
+                <div class="memory-icon">🎬</div>
+                <h4>Movie Nights</h4>
+                <p>Countless movies watched together, but we were only watching each other</p>
+            </div>
+            <div class="memory-card">
+                <div class="memory-icon">🌊</div>
+                <h4>Murdeshwar Trip</h4>
+                <p>Our first trip together - beaches, temples, and endless conversations</p>
+            </div>
+            <div class="memory-card">
+                <div class="memory-icon">🏠</div>
+                <h4>Meeting Family</h4>
+                <p>The day you met my parents and became part of the family</p>
+            </div>
+        </div>
+
+        <!-- Long Distance Promise -->
+        <div class="story-section">
+            <h2 class="story-title">Our Promise Through Distance</h2>
+            <div class="story-content">
+                <p>Life isn't always about the moments we share... Sometimes it's about the time we wait, the sacrifices we make, and the dreams we chase — for us.</p>
+                
+                <p>You want to wear that IPS or CBI badge with pride — not just for you, but for the little girl inside you who was always misunderstood. I want to build my business empire and create a life of abundance for us.</p>
+                
+                <p>We have dreams. Big ones. And to achieve them, we must walk through fire — even if it means walking alone for a while.</p>
+                
+                <p>Kannamma... I may not be able to see you for 4 more years. And that thought? It breaks me. But here's what gives me strength:</p>
+                
+                <p>The picture in my mind of us, five years from now — You stepping out of your office in uniform, radiant. Me arriving in my luxury car, standing in front of your dad, and saying: "I'm here. I've built my business. And I love your daughter. I always have."</p>
+            </div>
+        </div>
+
+        <!-- Final Message -->
+        <div class="story-section" style="background: linear-gradient(45deg, var(--primary), var(--secondary));">
+            <h2 class="story-title" style="color: white;">My 2nd Anniversary Promise to You</h2>
+            <div class="story-content" style="color: white; text-align: center;">
+                <p>Kannamma, these 2 years have been the most beautiful journey of my life. Every moment with you has been a blessing, and every memory we've created is precious to me.</p>
+                
+                <p>I may not have written down every scene the way it happened, but I wrote something no one else in this entire world could write. I wrote our story.</p>
+                
+                <p>So don't cry too much, baby. Be brave. Be strong. Because at the end of all your struggles... You'll find me. Waiting with arms wide open.</p>
+                
+                <p style="margin-top: 30px; font-size: 1.3rem; font-weight: bold;">
+                    Forever yours,<br>Kanna
+                </p>
+                <p style="margin-top: 15px; opacity: 0.9;">
+                    (27th oct forever 1:11)
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Secret Message Button -->
+    <div class="secret-message" onclick="toggleMessage()">
+        <i class="fas fa-envelope"></i> Secret Message
+    </div>
+    <div class="message-popup" id="secretMessage">
+        <h4>My Dearest Kannamma,</h4>
+        <p>Happy 2nd Anniversary my love! These 2 years have been the most beautiful of my life. Even though we're apart now, my love for you grows stronger every day.</p>
+        <p>Forever yours,<br>Kanna</p>
+    </div>
+
+    <script>
+        // FIXED Timeline Milestone Interaction
+        function showMilestone(number) {
+            // Hide all milestones first
+            document.querySelectorAll('.milestone-content').forEach(content => {
+                content.style.display = 'none';
+            });
+            // Show selected milestone
+            const milestone = document.getElementById('milestone' + number);
+            milestone.style.display = 'block';
+            
+            // Close milestone when clicking elsewhere
+            document.addEventListener('click', function closeMilestone(e) {
+                if (!e.target.closest('.timeline-milestone') && !e.target.closest('.milestone-content')) {
+                    milestone.style.display = 'none';
+                    document.removeEventListener('click', closeMilestone);
+                }
+            });
+        }
+
+        // Secret Message Toggle
+        function toggleMessage() {
+            const message = document.getElementById('secretMessage');
+            message.style.display = message.style.display === 'block' ? 'none' : 'block';
+        }
+
+        // 4-YEAR COUNTDOWN TIMER
+        function updateCountdown() {
+            // Set the target date (4 years from now)
+            const targetDate = new Date();
+            targetDate.setFullYear(targetDate.getFullYear() + 4);
+            
+            const now = new Date();
+            const difference = targetDate - now;
+            
+            const years = Math.floor(difference / (1000 * 60 * 60 * 24 * 365));
+            const days = Math.floor((difference % (1000 * 60 * 60 * 24 * 365)) / (1000 * 60 * 60 * 24));
+            const hours = Math.floor((difference % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+            const minutes = Math.floor((difference % (1000 * 60 * 60)) / (1000 * 60));
+            const seconds = Math.floor((difference % (1000 * 60)) / 1000);
+            
+            document.getElementById('years').textContent = years;
+            document.getElementById('days').textContent = days;
+            document.getElementById('hours').textContent = hours;
+            document.getElementById('minutes').textContent = minutes;
+            document.getElementById('seconds').textContent = seconds;
+        }
+
+        // Initialize with first milestone visible
+        document.addEventListener('DOMContentLoaded', function() {
+            updateCountdown();
+            setInterval(updateCountdown, 1000); // Update every second
+            
+            // Create floating nicknames
+            createFloatingElements();
+        });
+
+        // Create floating elements dynamically
+        function createFloatingElements() {
+            const nicknames = ['Picchi', 'Pandhi', 'Banagru', 'Megs', 'Ammalu', 'Nanna Baby', 'Meghana'];
+            const container = document.body;
+            
+            nicknames.forEach((nickname, index) => {
+                // Don't create duplicates of existing ones
+                if (index < 2) return;
+                
+                const element = document.createElement('div');
+                element.className = 'floating-element';
+                element.style.left = Math.random() * 80 + 10 + '%';
+                element.style.top = Math.random() * 80 + 10 + '%';
+                element.style.animationDelay = (index * 0.7) + 's';
+                
+                const content = document.createElement('div');
+                content.className = 'floating-nickname';
+                content.textContent = nickname;
+                
+                element.appendChild(content);
+                container.appendChild(element);
+            });
+        }
+
+        // Photo gallery interaction
+        document.querySelectorAll('.photo-item').forEach(item => {
+            item.addEventListener('click', function() {
+                this.style.transform = 'scale(1.1) rotate(5deg)';
+                setTimeout(() => {
+                    this.style.transform = '';
+                }, 500);
+            });
+        });
+
+        // Future cards animation
+        document.querySelectorAll('.future-card').forEach(card => {
+            card.addEventListener('mouseenter', function() {
+                this.style.transform = 'translateY(-10px) scale(1.02)';
+            });
+            
+            card.addEventListener('mouseleave', function() {
+                this.style.transform = 'translateY(0) scale(1)';
+            });
+        });
+    </script>
+</body>
+</html>
